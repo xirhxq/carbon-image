@@ -1,0 +1,42 @@
+{
+  "dark-pro": {
+    "theme": "dracula-pro",
+    "backgroundColor": "rgba(40, 42, 54, 1)",
+    "fontFamily": "Fira Code",
+    "fontSize": "16px",
+    "lineNumbers": true,
+    "exportSize": "2x",
+    "type": "png",
+    "windowControls": true,
+    "windowTheme": "sharp",
+    "dropShadow": false,
+    "paddingHorizontal": "40px",
+    "paddingVertical": "40px",
+    "lineHeight": "133%",
+    "squaredImage": false,
+    "watermark": false,
+    "widthAdjustment": true,
+    "selectedLines": "*"
+  },
+  "presentation": {
+    "theme": "monokai",
+    "backgroundColor": "rgba(39, 40, 34, 1)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "22px",
+    "lineNumbers": false,
+    "exportSize": "4x",
+    "dropShadow": true,
+    "dropShadowBlurRadius": "68px",
+    "dropShadowOffsetY": "20px",
+    "type": "png",
+    "windowControls": true,
+    "windowTheme": "bw",
+    "paddingHorizontal": "48px",
+    "paddingVertical": "48px",
+    "lineHeight": "140%",
+    "squaredImage": false,
+    "watermark": false,
+    "widthAdjustment": true,
+    "selectedLines": "*"
+  }
+}
